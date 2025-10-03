@@ -1,0 +1,37 @@
+.banner-section{
+    background-image: url(../images/Banner\ Image.png);
+    background-repeat: no-repeat;
+    height: 600px;
+    width: 1320px;
+    margin: 0 auto;
+}
+.banner-sub-title{
+    color: white;
+    padding: 193px 531px 10px 530px;
+    text-align: center;
+}
+.banner-title{
+    color: white;
+    padding: 0px 344px 177px 344px;
+    text-align: center;
+}
+.discount{
+    background-image: url(../images/New\ Year\ Photo.png);
+    background-repeat: no-repeat;
+    height: 500px;
+    width: 802.9px;
+    margin: 0 auto;
+}
+.welcome{
+    background-image: url(../images/Vectorrr.png);
+    background-repeat: no-repeat;
+    height: 600px;
+    width: 1320px;
+    margin: 0 auto;
+}
+.welcome h1{
+    font-size: 64px;
+    width: 642px;
+    height: 176px;
+    padding: 126px 552px 298px 126px;
+}

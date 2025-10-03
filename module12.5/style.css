@@ -1,0 +1,19 @@
+.container{
+    display: flex;
+}
+.box-1{
+    height: 100px;
+    width: 100px;
+    border: 2px solid peru;
+}
+.box-2{
+    height: 100px;
+    width: 100px;
+    border:  2px dashed purple;
+}
+.box-3{
+    height: 100px;
+    width: 100px;
+    border: none;
+    background-color: red;
+}

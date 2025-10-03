@@ -1,0 +1,16 @@
+.hero-container{
+    display: flex;
+    align-items: center;
+    background-color: lightcoral;
+    padding: 25px;
+    font-size: 1.25em;
+}
+.hero-container img{
+    width: 100%;
+    height: 400px;
+}
+body{
+    max-width: 900;
+    background-color: aqua;
+    margin: 0 auto;
+}

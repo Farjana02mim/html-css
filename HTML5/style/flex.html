@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Box</title>
+    <link rel="stylesheet" href="nav.css">
+    <style>
+        .container{
+            display: flex;
+            gap: 50px;
+        }
+        .container div{
+            border: 2px solid tomato;
+            height: 50px;
+            width: 200px;
+            font-size: 3em;
+        }
+
+        .box{
+            font-size: 4em;
+            height: 150px;
+            width: 150px;
+            border: 2px solid green;
+        }
+        .user-container{
+            display: flex;
+            justify-content: center;
+        }
+        .user{
+            border: 2px solid blue;
+            height: 150px;
+            width: 150px;
+            background-color: aqua;
+            font-size: 4em;
+        }
+        .card-container{
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .cont{
+            background-color: blanchedalmond;
+        }
+        .con{
+            background-color: aquamarine;
+            font-size: 2em;
+            height: 200px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="form.html">Form</a></li>
+                <li><a href="table.html">Table</a></li>
+                <li><a href="blogs.html">Blogs</a></li>
+                <li><a href="flex.html">Flex</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="container">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+    </div>
+
+    <div class="box-container">
+        <!-- <div class="box">1</div> -->
+         <!-- .box{$}*6 -->
+          <div class="box">1</div>
+          <div class="box">2</div>
+          <div class="box">3</div>
+          <div class="box">4</div>
+          <div class="box">5</div>
+          <div class="box">6</div>
+    </div>
+    <div class="user-container">
+        <!-- .user{user-$}*3 -->
+          <div class="user">user-1</div>
+          <div class="user">user-2</div>
+          <div class="user">user-3</div>
+    </div>
+    <div class="card-container">
+        <div class="user">user-1</div>
+        <div class="user">user-2</div>
+        <div class="user">user-3</div>
+        <div class="user">user-4</div>
+        <div class="user">user-5</div>
+        <div class="user">user-6</div>
+        <div class="user">user-7</div>
+        <div class="user">user-8</div>
+        <div class="user">user-9</div>
+        <div class="user">user-10</div>
+        <div class="user">user-11</div>
+        <div class="user">user-12</div>
+    </div>
+    <div class="cont">
+        <div class="con">mim-1</div>
+    </div>
+    </main>
+</body>
+</html>
